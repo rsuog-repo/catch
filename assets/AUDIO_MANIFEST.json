@@ -1,0 +1,253 @@
+{
+  "sampleRate": 44100,
+  "channels": 1,
+  "unlock": "user gesture",
+  "pause": "suspend; resume same offset",
+  "quickMute": "preserve channel settings",
+  "events": {
+    "G.hit": {
+      "file": "audio/G/hit.wav",
+      "duration_ms": 200,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "hit",
+      "world": "G"
+    },
+    "G.music": {
+      "file": "audio/G/music.m4a",
+      "duration_ms": 35555,
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "event": "music",
+      "world": "G",
+      "fallback": {
+        "file": "audio/G/music.mp3",
+        "duration_ms": 35605
+      },
+      "loopStartMs": 0,
+      "loopEndMs": 35555.556
+    },
+    "M.hit": {
+      "file": "audio/M/hit.wav",
+      "duration_ms": 200,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "hit",
+      "world": "M"
+    },
+    "M.music": {
+      "file": "audio/M/music.m4a",
+      "duration_ms": 40000,
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "event": "music",
+      "world": "M",
+      "fallback": {
+        "file": "audio/M/music.mp3",
+        "duration_ms": 40046
+      },
+      "loopStartMs": 0,
+      "loopEndMs": 40000.0
+    },
+    "click": {
+      "file": "audio/click.wav",
+      "duration_ms": 280,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "click",
+      "world": "shared"
+    },
+    "finish": {
+      "file": "audio/finish.wav",
+      "duration_ms": 520,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "finish",
+      "world": "shared"
+    },
+    "miss": {
+      "file": "audio/miss.wav",
+      "duration_ms": 400,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "miss",
+      "world": "shared"
+    },
+    "pause": {
+      "file": "audio/pause.wav",
+      "duration_ms": 400,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "pause",
+      "world": "shared"
+    },
+    "record": {
+      "file": "audio/record.wav",
+      "duration_ms": 640,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "record",
+      "world": "shared"
+    },
+    "select": {
+      "file": "audio/select.wav",
+      "duration_ms": 280,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "select",
+      "world": "shared"
+    },
+    "start": {
+      "file": "audio/start.wav",
+      "duration_ms": 360,
+      "loop": false,
+      "gain": 0.65,
+      "bus": "sfx",
+      "event": "start",
+      "world": "shared"
+    },
+    "F.music": {
+      "world": "F",
+      "event": "music",
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "loopStartMs": 0,
+      "loopEndMs": 29950,
+      "file": "audio/F/music.m4a",
+      "duration_ms": 30200,
+      "fallback": {
+        "file": "audio/F/music.mp3",
+        "duration_ms": 30250
+      }
+    },
+    "P.music": {
+      "world": "P",
+      "event": "music",
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "loopStartMs": 0,
+      "loopEndMs": 24000,
+      "file": "audio/P/music.m4a",
+      "duration_ms": 24250,
+      "fallback": {
+        "file": "audio/P/music.mp3",
+        "duration_ms": 24294
+      }
+    },
+    "S.music": {
+      "world": "S",
+      "event": "music",
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "loopStartMs": 0,
+      "loopEndMs": 30610,
+      "file": "audio/S/music.m4a",
+      "duration_ms": 30860,
+      "fallback": {
+        "file": "audio/S/music.mp3",
+        "duration_ms": 30903
+      }
+    },
+    "R.music": {
+      "world": "R",
+      "event": "music",
+      "loop": true,
+      "gain": 0.28,
+      "bus": "music",
+      "loopStartMs": 0,
+      "loopEndMs": 30690,
+      "file": "audio/R/music.m4a",
+      "duration_ms": 30940,
+      "fallback": {
+        "file": "audio/R/music.mp3",
+        "duration_ms": 30981
+      }
+    },
+    "F.hit": {
+      "file": "audio/F/hit.wav",
+      "world": "F",
+      "event": "hit",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 177
+    },
+    "P.hit": {
+      "file": "audio/P/hit.wav",
+      "world": "P",
+      "event": "hit",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 244
+    },
+    "R.hit": {
+      "file": "audio/R/hit.wav",
+      "world": "R",
+      "event": "hit",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 209
+    },
+    "S.hit": {
+      "file": "audio/S/hit.wav",
+      "world": "S",
+      "event": "hit",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 185
+    },
+    "rare3": {
+      "file": "audio/rare3.wav",
+      "world": "shared",
+      "event": "rare3",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 147
+    },
+    "rare5": {
+      "file": "audio/rare5.wav",
+      "world": "shared",
+      "event": "rare5",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 226
+    },
+    "rare10": {
+      "file": "audio/rare10.wav",
+      "world": "shared",
+      "event": "rare10",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 407
+    },
+    "rare25": {
+      "file": "audio/rare25.wav",
+      "world": "shared",
+      "event": "rare25",
+      "bus": "sfx",
+      "gain": 0.65,
+      "loop": false,
+      "duration_ms": 451
+    }
+  },
+  "sourceSelection": "Use AAC if supported, otherwise MP3. Retry MP3 on AAC decode failure. Never play both."
+}

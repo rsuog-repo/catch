@@ -1,0 +1,107 @@
+.catch-club {
+  --gold:#ffd443; --muted:#c0d2e7; --edge:#436184; --sky:#99e7ff;
+  color:#fff8ea; font:500 15px/1.35 Inter,Arial,sans-serif;
+  display:flex; flex-direction:column; min-height:0; max-height:inherit;
+  text-align:left; overflow-wrap:anywhere; font-variant-numeric:tabular-nums;
+}
+.catch-club * {box-sizing:border-box; min-width:0}
+.catch-club .cc-body {
+  display:flex; flex-direction:column; gap:10px; padding:6px; min-height:0;
+  overflow:auto; overscroll-behavior:contain; touch-action:pan-y;
+  scrollbar-width:thin; scrollbar-color:var(--edge) transparent;
+  container-type:inline-size;
+}
+.catch-club .cc-body>* {flex-shrink:0}
+.catch-club .cc-actions,.catch-club .cc-pair {
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px;
+}
+.catch-club .cc-actions {flex:none; padding:8px 6px 6px; grid-template-columns:2fr 3fr}
+.catch-club button,.catch-club select {
+  display:flex; align-items:center; justify-content:center; gap:6px;
+  min-height:46px; border:2px solid var(--edge); border-radius:14px; padding:4px;
+  font:700 15px/1.2 Inter,Arial,sans-serif; background:#213956; color:#fff8ea;
+  cursor:pointer; touch-action:manipulation; box-shadow:0 3px #091528;
+}
+.catch-club select {width:100%; padding:6px; font-size:16px; text-overflow:ellipsis}
+.catch-club button[aria-pressed=true] {border-color:var(--gold); color:var(--gold); background:#344766}
+.catch-club .cc-actions button:nth-child(2) {background:var(--gold); border-color:#ffe785; color:#14223a}
+.catch-club :focus-visible {outline:3px solid #a9d8ff; outline-offset:2px}
+.catch-club .cc-body:focus-visible {outline-offset:-3px}
+.catch-club .cc-art {
+  display:grid; place-items:center; width:36px; height:36px; border-radius:12px;
+  background:radial-gradient(ellipse,#537ba2,#223d62); overflow:hidden; font-weight:800;
+}
+.catch-club .cc-art img {display:block; width:100%;height:100%;object-fit:contain;min-height:0}
+.catch-club .cc-pair .cc-art img,.catch-club .cc-face img {object-fit:cover; object-position:50% 20%}
+.catch-club .cc-pair button:last-child .cc-art {background:linear-gradient(#ffbd6d,#a5483c)}
+.catch-club .cc-total,.catch-club .cc-line,.catch-club .cc-meter,.catch-club .cc-award,.catch-club .cc-row {
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+}
+.catch-club .cc-total {padding:6px 3px; color:var(--gold); font-size:16px}
+.catch-club .cc-total .cc-meter {width:52%}
+.catch-club .cc-meter {font-size:13px; white-space:nowrap; color:#e7f2ff}
+.catch-club .cc-meter strong {flex:none}
+.catch-club progress {flex:auto; height:8px; border:none; background:#101f36; border-radius:10px; overflow:hidden; accent-color:var(--gold)}
+.catch-club progress::-webkit-progress-bar {background:#101f36}
+.catch-club progress::-webkit-progress-value {background:linear-gradient(90deg,#ff982d,var(--gold));border-radius:8px}
+.catch-club .cc-grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr)); gap:9px}
+.catch-club .cc-tile,.catch-club .cc-award,.catch-club table {
+  border-radius:17px; background:linear-gradient(145deg,#294563,#182e4b);
+  border:1px solid var(--edge); padding:10px;
+}
+.catch-club .cc-tile {--tone:#d3e6fb; display:flex;flex-direction:column; gap:6px; border-top:3px solid var(--tone)}
+.catch-club [data-tier="3"] {--tone:#83deff}
+.catch-club [data-tier="5"] {--tone:#d9b4ff}
+.catch-club [data-tier="10"] {--tone:#ffda50}
+.catch-club [data-tier="25"] {--tone:#80ffe4; background:linear-gradient(135deg,#543773,#204962 72%)}
+.catch-club .cc-line {color:var(--tone);font-size:13px;flex-wrap:wrap;gap:3px}
+.catch-club .cc-line strong {font-size:17px}
+.catch-club .cc-tile .cc-art {width:100%;height:78px;font-size:30px;color:var(--tone);padding:6px}
+.catch-club .cc-locked .cc-art img {filter:brightness(0) opacity(.68)}
+.catch-club .cc-locked {color:var(--muted)}
+.catch-club .cc-meta {display:grid; margin-top:auto; font-size:13px;color:var(--muted)}
+.catch-club .cc-note {font-size:14px; color:var(--muted); line-height:1.45}
+.catch-club .cc-info,.catch-club .cc-row span {flex:1}
+.catch-club .cc-medal {
+  display:grid; place-items:center; width:42px;height:46px; background:#132642;color:var(--muted);
+  font-weight:800; clip-path:polygon(50% 0,98% 20%,98% 70%,50% 100%,2% 70%,2% 20%);
+}
+.catch-club .cc-won .cc-medal {background:linear-gradient(#fff0a0,#ffa422);color:#60360d;font-size:25px}
+.catch-club .cc-won,.catch-club .cc-title,.catch-club .cc-row strong {color:var(--gold)}
+.catch-club .cc-title {text-align:center; font-size:clamp(20px,4vh,28px);font-weight:800}
+.catch-club .cc-news {color:#b4ffda;background:#164348;padding:8px;border-radius:12px}
+.catch-club .cc-world {color:var(--sky);font-weight:700; border-bottom:1px solid var(--edge);padding-bottom:4px}
+.catch-club .cc-row {font-size:14px}
+.catch-club .cc-row strong {max-width:48%}
+.catch-club[data-view^=duel] .cc-body {text-align:center}
+.catch-club[data-view^=duel] .cc-total {justify-content:center}
+.catch-club .cc-face .cc-art {margin:auto;width:104px;height:104px;border-radius:50%;border:3px solid var(--gold);font-size:40px}
+.catch-club table {table-layout:fixed;width:100%;border-spacing:0;padding:5px;font-size:14px}
+.catch-club tr:nth-child(even) {background:#102943}
+.catch-club th,.catch-club td {padding:6px 1px}
+.catch-club tr:nth-child(2) {color:var(--gold);font-size:20px;font-weight:800}
+.catch-club.cc-still * {animation:none;transition:none}
+@container (max-width:330px) {
+  .catch-club .cc-pair button {flex-direction:column; font-size:14px;gap:2px}
+  .catch-club .cc-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .catch-club .cc-tile {padding:7px; font-size:14px}
+  .catch-club .cc-meta,.catch-club .cc-line,.catch-club table {font-size:12px}
+  .catch-club .cc-row {font-size:13px}
+}
+@media (max-height:420px) {
+  .catch-club .cc-body {gap:6px}
+  .catch-club .cc-face .cc-art {height:54px;width:54px}
+  .catch-club th,.catch-club td {padding:2px}
+}
+@media (prefers-reduced-motion:reduce) {
+  .catch-club * {animation:none;transition:none}
+}
+@container (max-width:330px) {
+  .catch-club .cc-pair .cc-art {display:none}
+  .catch-club .cc-pair button[aria-pressed=true] {box-shadow:inset 0 -3px var(--gold)}
+  .catch-club .cc-tile .cc-art {height:58px}
+  .catch-club .cc-total {padding-block:1px}
+  .catch-club .cc-meta {gap:3px}
+}
+.catch-club .cc-roll {overflow:hidden;height:1.35em;text-align:right}
+.catch-club .cc-roll span {display:block;height:1.35em}

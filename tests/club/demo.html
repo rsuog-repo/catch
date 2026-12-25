@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Лови! · Проверка экранов 02</title>
+<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../src/club.css">
+<style>
+body{margin:0;background:#111e33}
+#panelContent{display:flex;max-height:calc(100dvh - 34px);gap:7px;padding:12px}
+#slot{display:flex;flex-direction:column;min-height:0}
+#slot>.catch-club{min-height:0}
+#bar{display:flex;gap:6px;flex:none}
+#bar button{flex:1;background:#375477}
+#bar button:first-child{background:#ffd125;color:#121e33}
+#panelContent #bar button{min-height:44px;font-size:15px;padding:4px}
+#notice{font-size:12px}
+</style>
+<dialog><div id="panelContent"><h2></h2><div id="notice"></div><div id="slot"></div><div id="bar"></div></div></dialog>
+<script type="module">
+import {mountClub} from '../../src/club.js'
+import {fixture} from './events.js'
+const [config,checks]=await Promise.all(['CATCH','CHECKS'].map(n=>fetch(n+'.json').then(r=>r.json())))
+const q=new URLSearchParams(location.search)
+const f=fixture(config,checks.duel.plan)
+let duel=f.duel(!q.has('tie'),false), runId,clear
+const titles={album:'Альбом',awards:'Достижения',summary:'Итоги',duelSetup:'Семейный вызов',duelPass:'Второй раунд',duelResult:'Итоги вызова'}
+const $=s=>document.querySelector(s)
+const slot=$('#slot'),bar=$('#bar')
+const view=q.get('view')||'album'
+if(!view.startsWith('duel')&&!q.has('empty'))runId=f.full()
+if(q.has('long'))config.worlds.R.items[25].name='Крылатый игровой автомат с золотыми крыльями'
+if(q.has('warning'))$('#notice').textContent='Прогресс сохранён только в памяти'
+function show(name) {
+  clear?.()
+  $('h2').textContent=titles[name]
+  bar.replaceChildren()
+  function add(text,target){
+    const b=document.createElement('button')
+    b.textContent=text
+    b.onclick=()=>show(target)
+    bar.append(b)
+  }
+  if(name==='summary'){add('Ещё раз','summary');add('В меню','album')}
+  if(name==='album'||name==='awards'){
+    add(name==='album'?'Достижения':'Альбом',name==='album'?'awards':'album')
+    add('Вызов','duelSetup')
+  }
+  clear=mountClub(slot,name,{state:f.s,config,hero:'V',world:'G',runId,duel,
+    reduced:q.has('still'),assetUrl:path=>'../../assets/'+path},command=>{
+    window.lastCommand=command
+    if(command.type==='duelStart'){
+      duel=f.duel(true,false,command.firstHero)
+      show('duelPass')
+    }else if(command.type==='duelNext')show('duelResult')
+    else if(command.type==='duelRematch'){
+      duel=f.duel(false,false,duel.secondHero)
+      show('duelPass')
+    }else show('album')
+  })
+  if(!$('dialog').open)$('dialog').showModal()
+  ;(bar.firstChild&&name==='summary'?bar.firstChild:slot.querySelector('button')||slot.firstChild.firstChild).focus({preventScroll:true})
+}
+window.dispose=()=>clear()
+show(view)
+</script></html>

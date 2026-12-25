@@ -1,0 +1,3785 @@
+{
+  "version": "1.0-art",
+  "status": "FINAL",
+  "geometry": {
+    "width": 390,
+    "height": 480,
+    "feet": [
+      195,
+      428
+    ],
+    "item": [
+      44,
+      26
+    ],
+    "rim": 72,
+    "paths": {
+      "LT": [
+        [
+          27,
+          112
+        ],
+        [
+          110,
+          154
+        ],
+        [
+          110,
+          172
+        ]
+      ],
+      "RT": [
+        [
+          363,
+          112
+        ],
+        [
+          280,
+          154
+        ],
+        [
+          280,
+          172
+        ]
+      ],
+      "LB": [
+        [
+          27,
+          262
+        ],
+        [
+          110,
+          304
+        ],
+        [
+          110,
+          322
+        ]
+      ],
+      "RB": [
+        [
+          363,
+          262
+        ],
+        [
+          280,
+          304
+        ],
+        [
+          280,
+          322
+        ]
+      ]
+    }
+  },
+  "worlds": {
+    "G": {
+      "background": "G/background.webp",
+      "layers": {
+        "mid": {
+          "file": "G/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "G/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "G/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "G/receiver/front.webp",
+          "rect": [
+            72,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "G/receiver/back_L.webp",
+          "rect": [
+            72,
+            167,
+            94,
+            30
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "G/receiver/front.webp",
+          "rect": [
+            242,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "G/receiver/back_R.webp",
+          "rect": [
+            224,
+            167,
+            94,
+            30
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "G/receiver/front.webp",
+          "rect": [
+            72,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "G/receiver/back_L.webp",
+          "rect": [
+            72,
+            317,
+            94,
+            30
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "G/receiver/front.webp",
+          "rect": [
+            242,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "G/receiver/back_R.webp",
+          "rect": [
+            224,
+            317,
+            94,
+            30
+          ]
+        },
+        "pose_V_LT": {
+          "file": "G/hero/V/LT.webp",
+          "rect": [
+            118.7,
+            160.078,
+            128.62,
+            273.372
+          ]
+        },
+        "pose_V_RT": {
+          "file": "G/hero/V/RT.webp",
+          "rect": [
+            142.68,
+            160.078,
+            128.62,
+            273.372
+          ]
+        },
+        "pose_V_LB": {
+          "file": "G/hero/V/LB.webp",
+          "rect": [
+            113.714,
+            189.38,
+            128.816,
+            243.276
+          ]
+        },
+        "pose_V_RB": {
+          "file": "G/hero/V/RB.webp",
+          "rect": [
+            147.47,
+            189.38,
+            128.816,
+            243.276
+          ]
+        },
+        "portrait_V": {
+          "file": "G/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "G/hero/A/LT.webp",
+          "rect": [
+            122.793,
+            164.519,
+            128.226,
+            267.102
+          ]
+        },
+        "pose_A_RT": {
+          "file": "G/hero/A/RT.webp",
+          "rect": [
+            138.981,
+            164.519,
+            128.226,
+            267.102
+          ]
+        },
+        "pose_A_LB": {
+          "file": "G/hero/A/LB.webp",
+          "rect": [
+            114.042,
+            173.178,
+            134.312,
+            258.324
+          ]
+        },
+        "pose_A_RB": {
+          "file": "G/hero/A/RB.webp",
+          "rect": [
+            141.646,
+            173.178,
+            134.312,
+            258.324
+          ]
+        },
+        "portrait_A": {
+          "file": "G/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "G/cover.webp",
+      "items": {
+        "1": "G/item.webp",
+        "3": "G/items/3.webp",
+        "5": "G/items/5.webp",
+        "10": "G/items/10.webp",
+        "25": "G/items/25.webp"
+      },
+      "supports": "metal",
+      "effects": [
+        {
+          "id": "G3",
+          "file": "G/fx/G3.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 131,
+          "layer": 9,
+          "trigger": "hit:3",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 10
+        },
+        {
+          "id": "G5",
+          "file": "G/fx/G5.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 234,
+          "layer": 9,
+          "trigger": "hit:5",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 12
+        },
+        {
+          "id": "G10",
+          "file": "G/fx/G10.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 350,
+          "layer": 9,
+          "trigger": "hit:10",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 14
+        },
+        {
+          "id": "G25",
+          "file": "G/fx/G25.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 526,
+          "layer": 9,
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 16
+        }
+      ]
+    },
+    "M": {
+      "background": "M/background.webp",
+      "layers": {
+        "mid": {
+          "file": "M/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "M/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "M/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "M/receiver/front.webp",
+          "rect": [
+            72,
+            169,
+            76,
+            30
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "M/receiver/back_L.webp",
+          "rect": [
+            72,
+            169,
+            94,
+            30
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "M/receiver/front.webp",
+          "rect": [
+            242,
+            169,
+            76,
+            30
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "M/receiver/back_R.webp",
+          "rect": [
+            224,
+            169,
+            94,
+            30
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "M/receiver/front.webp",
+          "rect": [
+            72,
+            319,
+            76,
+            30
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "M/receiver/back_L.webp",
+          "rect": [
+            72,
+            319,
+            94,
+            30
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "M/receiver/front.webp",
+          "rect": [
+            242,
+            319,
+            76,
+            30
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "M/receiver/back_R.webp",
+          "rect": [
+            224,
+            319,
+            94,
+            30
+          ]
+        },
+        "pose_V_LT": {
+          "file": "M/hero/V/LT.webp",
+          "rect": [
+            107.287,
+            134.269,
+            143.161,
+            299.706
+          ]
+        },
+        "pose_V_RT": {
+          "file": "M/hero/V/RT.webp",
+          "rect": [
+            139.552,
+            134.269,
+            143.161,
+            299.706
+          ]
+        },
+        "pose_V_LB": {
+          "file": "M/hero/V/LB.webp",
+          "rect": [
+            107.925,
+            151.025,
+            147.375,
+            282.15
+          ]
+        },
+        "pose_V_RB": {
+          "file": "M/hero/V/RB.webp",
+          "rect": [
+            134.7,
+            151.025,
+            147.375,
+            282.15
+          ]
+        },
+        "portrait_V": {
+          "file": "M/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "M/hero/A/LT.webp",
+          "rect": [
+            109.6,
+            130.32,
+            152.012,
+            305.976
+          ]
+        },
+        "pose_A_RT": {
+          "file": "M/hero/A/RT.webp",
+          "rect": [
+            128.388,
+            130.32,
+            152.012,
+            305.976
+          ]
+        },
+        "pose_A_LB": {
+          "file": "M/hero/A/LB.webp",
+          "rect": [
+            115.392,
+            165.636,
+            135.034,
+            268.356
+          ]
+        },
+        "pose_A_RB": {
+          "file": "M/hero/A/RB.webp",
+          "rect": [
+            139.574,
+            165.636,
+            135.034,
+            268.356
+          ]
+        },
+        "portrait_A": {
+          "file": "M/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "M/cover.webp",
+      "items": {
+        "1": "M/item.webp",
+        "3": "M/items/3.webp",
+        "5": "M/items/5.webp",
+        "10": "M/items/10.webp",
+        "25": "M/items/25.webp"
+      },
+      "supports": "wood",
+      "effects": [
+        {
+          "id": "M3",
+          "file": "M/fx/M3.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 131,
+          "layer": 9,
+          "trigger": "hit:3",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 10
+        },
+        {
+          "id": "M5",
+          "file": "M/fx/M5.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 234,
+          "layer": 9,
+          "trigger": "hit:5",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 12
+        },
+        {
+          "id": "M10",
+          "file": "M/fx/M10.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 350,
+          "layer": 9,
+          "trigger": "hit:10",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 14
+        },
+        {
+          "id": "M25",
+          "file": "M/fx/M25.svg",
+          "rect": [
+            -56.0,
+            -36.0,
+            112,
+            72
+          ],
+          "anchor": [
+            56.0,
+            36.0
+          ],
+          "durationMs": 526,
+          "layer": 9,
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "frames": [
+            [
+              0,
+              0.65,
+              0.25
+            ],
+            [
+              0.3,
+              0.96,
+              1
+            ],
+            [
+              1,
+              1.12,
+              0
+            ]
+          ],
+          "origin": "catch",
+          "rise": 16
+        }
+      ]
+    },
+    "F": {
+      "background": "F/background.webp",
+      "layers": {
+        "mid": {
+          "file": "F/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "F/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "F/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "F/receiver/front.webp",
+          "rect": [
+            72,
+            165,
+            76,
+            36
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "F/receiver/back_LT.webp",
+          "rect": [
+            72,
+            165,
+            106,
+            36
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "F/receiver/front.webp",
+          "rect": [
+            242,
+            165,
+            76,
+            36
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "F/receiver/back_RT.webp",
+          "rect": [
+            212,
+            165,
+            106,
+            36
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "F/receiver/front.webp",
+          "rect": [
+            72,
+            315,
+            76,
+            36
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "F/receiver/back_LB.webp",
+          "rect": [
+            72,
+            315,
+            106,
+            36
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "F/receiver/front.webp",
+          "rect": [
+            242,
+            315,
+            76,
+            36
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "F/receiver/back_RB.webp",
+          "rect": [
+            212,
+            315,
+            106,
+            36
+          ]
+        },
+        "pose_V_LT": {
+          "file": "F/hero/V/LT.webp",
+          "rect": [
+            115.498,
+            159.6037,
+            138.659,
+            271.7666
+          ]
+        },
+        "pose_V_RT": {
+          "file": "F/hero/V/RT.webp",
+          "rect": [
+            135.843,
+            159.6037,
+            138.659,
+            271.7666
+          ]
+        },
+        "pose_V_LB": {
+          "file": "F/hero/V/LB.webp",
+          "rect": [
+            115.352,
+            196.4687,
+            134.672,
+            234.4387
+          ]
+        },
+        "pose_V_RB": {
+          "file": "F/hero/V/RB.webp",
+          "rect": [
+            139.976,
+            196.4687,
+            134.672,
+            234.4387
+          ]
+        },
+        "portrait_V": {
+          "file": "F/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "F/hero/A/LT.webp",
+          "rect": [
+            116.124,
+            159.6037,
+            138.659,
+            271.7666
+          ]
+        },
+        "pose_A_RT": {
+          "file": "F/hero/A/RT.webp",
+          "rect": [
+            135.217,
+            159.6037,
+            138.659,
+            271.7666
+          ]
+        },
+        "pose_A_LB": {
+          "file": "F/hero/A/LB.webp",
+          "rect": [
+            117.176,
+            164.1118,
+            134.672,
+            267.2019
+          ]
+        },
+        "pose_A_RB": {
+          "file": "F/hero/A/RB.webp",
+          "rect": [
+            138.152,
+            164.1118,
+            134.672,
+            267.2019
+          ]
+        },
+        "portrait_A": {
+          "file": "F/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "F/cover.webp",
+      "items": {
+        "1": "F/item.webp",
+        "3": "F/items/3.webp",
+        "5": "F/items/5.webp",
+        "10": "F/items/10.webp",
+        "25": "F/items/25.webp"
+      },
+      "supports": "custom",
+      "effects": [
+        {
+          "id": "ripple",
+          "file": "F/fx/ripple.webp",
+          "rect": [
+            -30,
+            12,
+            64,
+            16
+          ],
+          "anchor": [
+            30,
+            -12
+          ],
+          "durationMs": 840,
+          "layer": "behind",
+          "trigger": "spawn",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.35,
+              0,
+              0
+            ],
+            [
+              0.18,
+              0.95,
+              0.6,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "arc",
+          "file": "F/fx/arc.webp",
+          "rect": [
+            -50,
+            -53,
+            100,
+            52
+          ],
+          "anchor": [
+            50,
+            53
+          ],
+          "durationMs": 710,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ]
+        },
+        {
+          "id": "tail1a",
+          "file": "F/fx/tail1a.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": "item",
+          "trigger": "flight:1",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            "F/item.webp",
+            "F/fx/tail1a.webp",
+            "F/item.webp",
+            "F/fx/tail1b.webp"
+          ],
+          "loop": true,
+          "mirrorRight": true
+        },
+        {
+          "id": "tail3a",
+          "file": "F/fx/tail3a.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": "item",
+          "trigger": "flight:3",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            "F/items/3.webp",
+            "F/fx/tail3a.webp",
+            "F/items/3.webp",
+            "F/fx/tail3b.webp"
+          ],
+          "loop": true,
+          "mirrorRight": true
+        },
+        {
+          "id": "tail5a",
+          "file": "F/fx/tail5a.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": "item",
+          "trigger": "flight:5",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            "F/items/5.webp",
+            "F/fx/tail5a.webp",
+            "F/items/5.webp",
+            "F/fx/tail5b.webp"
+          ],
+          "loop": true,
+          "mirrorRight": true
+        },
+        {
+          "id": "tail10a",
+          "file": "F/fx/tail10a.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": "item",
+          "trigger": "flight:10",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            "F/items/10.webp",
+            "F/fx/tail10a.webp",
+            "F/items/10.webp",
+            "F/fx/tail10b.webp"
+          ],
+          "loop": true,
+          "mirrorRight": true
+        },
+        {
+          "id": "tail25a",
+          "file": "F/fx/tail25a.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": "item",
+          "trigger": "flight:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "frames": [
+            "F/items/25.webp",
+            "F/fx/tail25a.webp",
+            "F/items/25.webp",
+            "F/fx/tail25b.webp"
+          ],
+          "loop": true,
+          "mirrorRight": true
+        },
+        {
+          "id": "flexLT",
+          "file": "F/fx/flexLT.webp",
+          "rect": [
+            -38,
+            -7,
+            106,
+            36
+          ],
+          "anchor": [
+            38,
+            7
+          ],
+          "durationMs": 240,
+          "layer": "back",
+          "trigger": "hit",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0.45,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "lane": "LT",
+          "frames": [
+            "F/receiver/back_LT.webp",
+            "F/fx/flexLT.webp",
+            "F/receiver/back_LT.webp"
+          ]
+        },
+        {
+          "id": "flexRT",
+          "file": "F/fx/flexRT.webp",
+          "rect": [
+            -68,
+            -7,
+            106,
+            36
+          ],
+          "anchor": [
+            68,
+            7
+          ],
+          "durationMs": 240,
+          "layer": "back",
+          "trigger": "hit",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0.45,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "lane": "RT",
+          "frames": [
+            "F/receiver/back_RT.webp",
+            "F/fx/flexRT.webp",
+            "F/receiver/back_RT.webp"
+          ]
+        },
+        {
+          "id": "flexLB",
+          "file": "F/fx/flexLB.webp",
+          "rect": [
+            -38,
+            -7,
+            106,
+            36
+          ],
+          "anchor": [
+            38,
+            7
+          ],
+          "durationMs": 240,
+          "layer": "back",
+          "trigger": "hit",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0.45,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "lane": "LB",
+          "frames": [
+            "F/receiver/back_LB.webp",
+            "F/fx/flexLB.webp",
+            "F/receiver/back_LB.webp"
+          ]
+        },
+        {
+          "id": "flexRB",
+          "file": "F/fx/flexRB.webp",
+          "rect": [
+            -68,
+            -7,
+            106,
+            36
+          ],
+          "anchor": [
+            68,
+            7
+          ],
+          "durationMs": 240,
+          "layer": "back",
+          "trigger": "hit",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0.45,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "lane": "RB",
+          "frames": [
+            "F/receiver/back_RB.webp",
+            "F/fx/flexRB.webp",
+            "F/receiver/back_RB.webp"
+          ]
+        },
+        {
+          "id": "joyV",
+          "file": "F/fx/joyV.webp",
+          "rect": [
+            -29,
+            -58,
+            58,
+            58
+          ],
+          "anchor": [
+            29,
+            58
+          ],
+          "durationMs": 670,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ],
+          "hero": "V",
+          "origin": [
+            195,
+            137
+          ]
+        },
+        {
+          "id": "joyA",
+          "file": "F/fx/joyA.webp",
+          "rect": [
+            -29,
+            -58,
+            58,
+            58
+          ],
+          "anchor": [
+            29,
+            58
+          ],
+          "durationMs": 670,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ],
+          "hero": "A",
+          "origin": [
+            195,
+            137
+          ]
+        }
+      ]
+    },
+    "P": {
+      "background": "P/background.webp",
+      "layers": {
+        "mid": {
+          "file": "P/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "P/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "P/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "P/receiver/front.webp",
+          "rect": [
+            72,
+            165,
+            76,
+            36
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "P/receiver/back_LT.webp",
+          "rect": [
+            72,
+            165,
+            106,
+            36
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "P/receiver/front.webp",
+          "rect": [
+            242,
+            165,
+            76,
+            36
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "P/receiver/back_RT.webp",
+          "rect": [
+            212,
+            165,
+            106,
+            36
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "P/receiver/front.webp",
+          "rect": [
+            72,
+            315,
+            76,
+            36
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "P/receiver/back_LB.webp",
+          "rect": [
+            72,
+            315,
+            106,
+            36
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "P/receiver/front.webp",
+          "rect": [
+            242,
+            315,
+            76,
+            36
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "P/receiver/back_RB.webp",
+          "rect": [
+            212,
+            315,
+            106,
+            36
+          ]
+        },
+        "pose_V_LT": {
+          "file": "P/hero/V/LT.webp",
+          "rect": [
+            115.498,
+            164.0441,
+            138.659,
+            270.3567
+          ]
+        },
+        "pose_V_RT": {
+          "file": "P/hero/V/RT.webp",
+          "rect": [
+            135.843,
+            164.0441,
+            138.659,
+            270.3567
+          ]
+        },
+        "pose_V_LB": {
+          "file": "P/hero/V/LB.webp",
+          "rect": [
+            111.704,
+            200.6152,
+            134.672,
+            233.168
+          ]
+        },
+        "pose_V_RB": {
+          "file": "P/hero/V/RB.webp",
+          "rect": [
+            143.624,
+            200.6152,
+            134.672,
+            233.168
+          ]
+        },
+        "portrait_V": {
+          "file": "P/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "P/hero/A/LT.webp",
+          "rect": [
+            115.811,
+            164.0441,
+            138.659,
+            270.3567
+          ]
+        },
+        "pose_A_RT": {
+          "file": "P/hero/A/RT.webp",
+          "rect": [
+            135.53,
+            164.0441,
+            138.659,
+            270.3567
+          ]
+        },
+        "pose_A_LB": {
+          "file": "P/hero/A/LB.webp",
+          "rect": [
+            113.528,
+            168.7346,
+            134.672,
+            265.5525
+          ]
+        },
+        "pose_A_RB": {
+          "file": "P/hero/A/RB.webp",
+          "rect": [
+            141.8,
+            168.7346,
+            134.672,
+            265.5525
+          ]
+        },
+        "portrait_A": {
+          "file": "P/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "P/cover.webp",
+      "items": {
+        "1": "P/item.webp",
+        "3": "P/items/3.webp",
+        "5": "P/items/5.webp",
+        "10": "P/items/10.webp",
+        "25": "P/items/25.webp"
+      },
+      "supports": "custom",
+      "effects": [
+        {
+          "id": "flags",
+          "file": "P/fx/flags.webp",
+          "rect": [
+            -52,
+            -58,
+            104,
+            54
+          ],
+          "anchor": [
+            52,
+            58
+          ],
+          "durationMs": 580,
+          "layer": "feedback",
+          "trigger": "hit:10",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ],
+          "angle": [
+            [
+              0,
+              -16
+            ],
+            [
+              0.27,
+              12
+            ],
+            [
+              0.65,
+              -9
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "id": "visor",
+          "file": "P/fx/visor.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 390,
+          "layer": "itemOverlay",
+          "trigger": "flight:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              1,
+              -5,
+              0
+            ],
+            [
+              0.45,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              7,
+              -1
+            ]
+          ],
+          "loop": true
+        },
+        {
+          "id": "shine",
+          "file": "P/fx/shine.webp",
+          "rect": [
+            -23,
+            -16,
+            46,
+            32
+          ],
+          "anchor": [
+            23,
+            16
+          ],
+          "durationMs": 440,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              1,
+              -10,
+              -14
+            ],
+            [
+              0.2,
+              1,
+              1,
+              2,
+              -10
+            ],
+            [
+              0.46,
+              0,
+              0.6,
+              14,
+              -4
+            ],
+            [
+              1,
+              0,
+              1,
+              14,
+              0
+            ]
+          ]
+        },
+        {
+          "id": "wheel",
+          "file": "P/item.webp",
+          "rect": [
+            -22,
+            -13,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            13
+          ],
+          "durationMs": 710,
+          "layer": "item",
+          "trigger": "flight:1",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1,
+              0,
+              0
+            ]
+          ],
+          "loop": true,
+          "angle": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              360
+            ]
+          ],
+          "reverseRight": true
+        },
+        {
+          "id": "car",
+          "file": "P/fx/car.webp",
+          "rect": [
+            -40,
+            -9,
+            80,
+            18
+          ],
+          "anchor": [
+            40,
+            9
+          ],
+          "durationMs": 1900,
+          "layer": "background",
+          "trigger": "ambient",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              1,
+              1,
+              -42,
+              123
+            ],
+            [
+              1,
+              1,
+              1,
+              432,
+              123
+            ]
+          ],
+          "periodMs": 31000,
+          "delayMs": 14000
+        },
+        {
+          "id": "joyV",
+          "file": "P/fx/joyV.webp",
+          "rect": [
+            -29,
+            -58,
+            58,
+            58
+          ],
+          "anchor": [
+            29,
+            58
+          ],
+          "durationMs": 670,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ],
+          "hero": "V",
+          "origin": [
+            195,
+            137
+          ]
+        },
+        {
+          "id": "joyA",
+          "file": "P/fx/joyA.webp",
+          "rect": [
+            -29,
+            -58,
+            58,
+            58
+          ],
+          "anchor": [
+            29,
+            58
+          ],
+          "durationMs": 670,
+          "layer": "feedback",
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keys": [
+            [
+              0,
+              0,
+              0.6,
+              0,
+              0
+            ],
+            [
+              0.22,
+              1,
+              1,
+              0,
+              -3
+            ],
+            [
+              0.75,
+              0.95,
+              1,
+              0,
+              -7
+            ],
+            [
+              1,
+              0,
+              1,
+              0,
+              -12
+            ]
+          ],
+          "hero": "A",
+          "origin": [
+            195,
+            137
+          ]
+        }
+      ]
+    },
+    "S": {
+      "background": "S/background.webp",
+      "layers": {
+        "mid": {
+          "file": "S/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "S/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "S/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "S/receiver/front.webp",
+          "rect": [
+            72,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "S/receiver/back_L.webp",
+          "rect": [
+            72,
+            167,
+            104,
+            30
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "S/receiver/front.webp",
+          "rect": [
+            242,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "S/receiver/back_R.webp",
+          "rect": [
+            214,
+            167,
+            104,
+            30
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "S/receiver/front.webp",
+          "rect": [
+            72,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "S/receiver/back_L.webp",
+          "rect": [
+            72,
+            317,
+            104,
+            30
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "S/receiver/front.webp",
+          "rect": [
+            242,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "S/receiver/back_R.webp",
+          "rect": [
+            214,
+            317,
+            104,
+            30
+          ]
+        },
+        "pose_V_LT": {
+          "file": "S/hero/V/LT.webp",
+          "rect": [
+            105.99,
+            137.107,
+            155.25,
+            302.19
+          ]
+        },
+        "pose_V_RT": {
+          "file": "S/hero/V/RT.webp",
+          "rect": [
+            128.76,
+            137.107,
+            155.25,
+            302.19
+          ]
+        },
+        "pose_V_LB": {
+          "file": "S/hero/V/LB.webp",
+          "rect": [
+            106.555,
+            187.712,
+            149.625,
+            251.45
+          ]
+        },
+        "pose_V_RB": {
+          "file": "S/hero/V/RB.webp",
+          "rect": [
+            133.82,
+            187.712,
+            149.625,
+            251.45
+          ]
+        },
+        "portrait_V": {
+          "file": "S/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "S/hero/A/LT.webp",
+          "rect": [
+            107.37,
+            136.266,
+            158.7,
+            303.064
+          ]
+        },
+        "pose_A_RT": {
+          "file": "S/hero/A/RT.webp",
+          "rect": [
+            123.93,
+            136.266,
+            158.7,
+            303.064
+          ]
+        },
+        "pose_A_LB": {
+          "file": "S/hero/A/LB.webp",
+          "rect": [
+            111.21,
+            164.544,
+            149.625,
+            273.687
+          ]
+        },
+        "pose_A_RB": {
+          "file": "S/hero/A/RB.webp",
+          "rect": [
+            129.165,
+            164.544,
+            149.625,
+            273.687
+          ]
+        },
+        "portrait_A": {
+          "file": "S/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "S/cover.webp",
+      "items": {
+        "1": "S/item.webp",
+        "3": "S/items/3.webp",
+        "5": "S/items/5.webp",
+        "10": "S/items/10.webp",
+        "25": "S/items/25.webp"
+      },
+      "supports": "custom",
+      "effects": [
+        {
+          "id": "S-orbit",
+          "file": "S/planet.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ],
+          "anchor": [
+            195,
+            240
+          ],
+          "durationMs": 42000,
+          "layer": 1,
+          "trigger": "idle",
+          "reduced": "omit",
+          "keyframes": {
+            "dy": [
+              0,
+              -2,
+              0,
+              2,
+              0
+            ],
+            "loop": true
+          }
+        },
+        {
+          "id": "S-spin1",
+          "file": "S/item.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 1600,
+          "layer": 6,
+          "trigger": "flight:1",
+          "reduced": "omit",
+          "keyframes": {
+            "degrees": [
+              0,
+              -8,
+              0,
+              8,
+              0
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "S-spin3",
+          "file": "S/items/3.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 1600,
+          "layer": 6,
+          "trigger": "flight:3",
+          "reduced": "omit",
+          "keyframes": {
+            "degrees": [
+              0,
+              -8,
+              0,
+              8,
+              0
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "S-spin5",
+          "file": "S/items/5.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 1600,
+          "layer": 6,
+          "trigger": "flight:5",
+          "reduced": "omit",
+          "keyframes": {
+            "degrees": [
+              0,
+              -8,
+              0,
+              8,
+              0
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "S-spin10",
+          "file": "S/items/10.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 1600,
+          "layer": 6,
+          "trigger": "flight:10",
+          "reduced": "omit",
+          "keyframes": {
+            "degrees": [
+              0,
+              -8,
+              0,
+              8,
+              0
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "S-spin25",
+          "file": "S/items/25.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 1600,
+          "layer": 6,
+          "trigger": "flight:25",
+          "reduced": "omit",
+          "keyframes": {
+            "degrees": [
+              0,
+              -8,
+              0,
+              8,
+              0
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "S-wave1",
+          "file": "S/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 210,
+          "layer": 8,
+          "trigger": "hit:1",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "S-wave3",
+          "file": "S/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 285,
+          "layer": 8,
+          "trigger": "hit:3",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "S-wave5",
+          "file": "S/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 365,
+          "layer": 8,
+          "trigger": "hit:5",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "S-wave10",
+          "file": "S/fx/legend.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 510,
+          "layer": 8,
+          "trigger": "hit:10",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "S-wave25",
+          "file": "S/fx/jackpot.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 710,
+          "layer": 8,
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              -25,
+              0,
+              45
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "S-joyV",
+          "file": "S/hero/V/end.webp",
+          "rect": [
+            -24,
+            -48,
+            48,
+            48
+          ],
+          "anchor": [
+            24,
+            48
+          ],
+          "durationMs": 690,
+          "layer": 9,
+          "trigger": "hit:25:V",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.8,
+              1,
+              0.97
+            ],
+            "opacity": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "id": "S-joyA",
+          "file": "S/hero/A/end.webp",
+          "rect": [
+            -24,
+            -48,
+            48,
+            48
+          ],
+          "anchor": [
+            24,
+            48
+          ],
+          "durationMs": 690,
+          "layer": 9,
+          "trigger": "hit:25:A",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.8,
+              1,
+              0.97
+            ],
+            "opacity": [
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    "R": {
+      "background": "R/background.webp",
+      "layers": {
+        "mid": {
+          "file": "R/mid.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "lanes": {
+          "file": "R/lanes.webp",
+          "rect": [
+            0,
+            0,
+            390,
+            480
+          ]
+        },
+        "item": {
+          "file": "R/item.webp",
+          "rect": [
+            0,
+            0,
+            44,
+            26
+          ]
+        },
+        "receiver_LT_front": {
+          "file": "R/receiver/front.webp",
+          "rect": [
+            72,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_LT_back": {
+          "file": "R/receiver/back_L.webp",
+          "rect": [
+            72,
+            167,
+            104,
+            30
+          ]
+        },
+        "receiver_RT_front": {
+          "file": "R/receiver/front.webp",
+          "rect": [
+            242,
+            167,
+            76,
+            30
+          ]
+        },
+        "receiver_RT_back": {
+          "file": "R/receiver/back_R.webp",
+          "rect": [
+            214,
+            167,
+            104,
+            30
+          ]
+        },
+        "receiver_LB_front": {
+          "file": "R/receiver/front.webp",
+          "rect": [
+            72,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_LB_back": {
+          "file": "R/receiver/back_L.webp",
+          "rect": [
+            72,
+            317,
+            104,
+            30
+          ]
+        },
+        "receiver_RB_front": {
+          "file": "R/receiver/front.webp",
+          "rect": [
+            242,
+            317,
+            76,
+            30
+          ]
+        },
+        "receiver_RB_back": {
+          "file": "R/receiver/back_R.webp",
+          "rect": [
+            214,
+            317,
+            104,
+            30
+          ]
+        },
+        "pose_V_LT": {
+          "file": "R/hero/V/LT.webp",
+          "rect": [
+            104.61,
+            133.779,
+            155.25,
+            314.562
+          ]
+        },
+        "pose_V_RT": {
+          "file": "R/hero/V/RT.webp",
+          "rect": [
+            130.14,
+            133.779,
+            155.25,
+            314.562
+          ]
+        },
+        "pose_V_LB": {
+          "file": "R/hero/V/LB.webp",
+          "rect": [
+            105.89,
+            184.455,
+            148.96,
+            264.299
+          ]
+        },
+        "pose_V_RB": {
+          "file": "R/hero/V/RB.webp",
+          "rect": [
+            135.15,
+            184.455,
+            148.96,
+            264.299
+          ]
+        },
+        "portrait_V": {
+          "file": "R/hero/V/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        },
+        "pose_A_LT": {
+          "file": "R/hero/A/LT.webp",
+          "rect": [
+            109.44,
+            133.918,
+            160.77,
+            313.639
+          ]
+        },
+        "pose_A_RT": {
+          "file": "R/hero/A/RT.webp",
+          "rect": [
+            119.79,
+            133.918,
+            160.77,
+            313.639
+          ]
+        },
+        "pose_A_LB": {
+          "file": "R/hero/A/LB.webp",
+          "rect": [
+            113.87,
+            155.468,
+            143.64,
+            292.82
+          ]
+        },
+        "pose_A_RB": {
+          "file": "R/hero/A/RB.webp",
+          "rect": [
+            132.49,
+            155.468,
+            143.64,
+            292.82
+          ]
+        },
+        "portrait_A": {
+          "file": "R/hero/A/portrait.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ]
+        }
+      },
+      "cover": "R/cover.webp",
+      "items": {
+        "1": "R/item.webp",
+        "3": "R/items/3.webp",
+        "5": "R/items/5.webp",
+        "10": "R/items/10.webp",
+        "25": "R/items/25.webp"
+      },
+      "supports": "custom",
+      "effects": [
+        {
+          "id": "R-flap",
+          "file": "R/fx/flap.webp",
+          "rect": [
+            -22,
+            -26,
+            44,
+            26
+          ],
+          "anchor": [
+            22,
+            26
+          ],
+          "durationMs": 440,
+          "layer": 6,
+          "trigger": "flight:25",
+          "reduced": "omit",
+          "keyframes": {
+            "frames": [
+              "R/items/25.webp",
+              "R/fx/flap.webp",
+              "R/items/25.webp"
+            ],
+            "loop": true,
+            "replace": true
+          }
+        },
+        {
+          "id": "R-wave1",
+          "file": "R/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 210,
+          "layer": 8,
+          "trigger": "hit:1",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "R-wave3",
+          "file": "R/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 285,
+          "layer": 8,
+          "trigger": "hit:3",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "R-wave5",
+          "file": "R/fx/hit.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 365,
+          "layer": 8,
+          "trigger": "hit:5",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "R-wave10",
+          "file": "R/fx/legend.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 510,
+          "layer": 8,
+          "trigger": "hit:10",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "R-wave25",
+          "file": "R/fx/jackpot.webp",
+          "rect": [
+            -55,
+            -37.5,
+            110,
+            75
+          ],
+          "anchor": [
+            55,
+            37.5
+          ],
+          "durationMs": 710,
+          "layer": 8,
+          "trigger": "hit:25",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.58,
+              0.9,
+              1
+            ],
+            "opacity": [
+              0.55,
+              1,
+              0
+            ],
+            "degrees": [
+              0,
+              0,
+              0
+            ],
+            "replace": true
+          }
+        },
+        {
+          "id": "R-joyV",
+          "file": "R/hero/V/end.webp",
+          "rect": [
+            -24,
+            -48,
+            48,
+            48
+          ],
+          "anchor": [
+            24,
+            48
+          ],
+          "durationMs": 690,
+          "layer": 9,
+          "trigger": "hit:25:V",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.8,
+              1,
+              0.97
+            ],
+            "opacity": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "id": "R-joyA",
+          "file": "R/hero/A/end.webp",
+          "rect": [
+            -24,
+            -48,
+            48,
+            48
+          ],
+          "anchor": [
+            24,
+            48
+          ],
+          "durationMs": 690,
+          "layer": 9,
+          "trigger": "hit:25:A",
+          "reduced": "omit",
+          "keyframes": {
+            "scale": [
+              0.8,
+              1,
+              0.97
+            ],
+            "opacity": [
+              0,
+              1,
+              0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "shared": {
+    "icons": {
+      "1": "shared/icons/1.svg",
+      "3": "shared/icons/3.svg",
+      "5": "shared/icons/5.svg",
+      "10": "shared/icons/10.svg",
+      "25": "shared/icons/25.svg",
+      "album": "shared/icons/album.svg",
+      "awards": "shared/icons/awards.svg",
+      "duel": "shared/icons/duel.svg",
+      "reset": "shared/icons/reset.svg"
+    },
+    "palette": {
+      "1": {
+        "color": "#FFF4C9",
+        "label": "Обычный",
+        "fallback": "+1"
+      },
+      "3": {
+        "color": "#61E3FF",
+        "label": "Редкий",
+        "fallback": "+3"
+      },
+      "5": {
+        "color": "#CF92FF",
+        "label": "Эпический",
+        "fallback": "+5"
+      },
+      "10": {
+        "color": "#FFD544",
+        "label": "Легендарный",
+        "fallback": "+10"
+      },
+      "25": {
+        "color": "#FF9BAD",
+        "label": "Сверхредкий",
+        "fallback": "+25"
+      }
+    },
+    "rainbow": [
+      "#ff678a",
+      "#ffbd4a",
+      "#fff461",
+      "#66ffb0",
+      "#4addff",
+      "#9e87ff",
+      "#fc7fff"
+    ],
+    "fallback": {
+      "album": "Альбом",
+      "awards": "Достижения",
+      "duel": "Вызов",
+      "reset": "Темп 1"
+    },
+    "effects": [
+      {
+        "id": "hit3",
+        "file": "shared/fx/hit3.svg",
+        "rect": [
+          -56.0,
+          -36.0,
+          112,
+          72
+        ],
+        "anchor": [
+          56.0,
+          36.0
+        ],
+        "durationMs": 180,
+        "layer": 8,
+        "trigger": "hit:3",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            0.17,
+            0.92,
+            1
+          ],
+          [
+            0.56,
+            1,
+            0.75
+          ],
+          [
+            1,
+            1.12,
+            0
+          ]
+        ],
+        "origin": "catch"
+      },
+      {
+        "id": "hit5",
+        "file": "shared/fx/hit5.svg",
+        "rect": [
+          -56.0,
+          -36.0,
+          112,
+          72
+        ],
+        "anchor": [
+          56.0,
+          36.0
+        ],
+        "durationMs": 320,
+        "layer": 8,
+        "trigger": "hit:5",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            0.17,
+            0.92,
+            1
+          ],
+          [
+            0.56,
+            1,
+            0.75
+          ],
+          [
+            1,
+            1.12,
+            0
+          ]
+        ],
+        "origin": "catch"
+      },
+      {
+        "id": "hit10",
+        "file": "shared/fx/hit10.svg",
+        "rect": [
+          -56.0,
+          -36.0,
+          112,
+          72
+        ],
+        "anchor": [
+          56.0,
+          36.0
+        ],
+        "durationMs": 480,
+        "layer": 8,
+        "trigger": "hit:10",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            0.17,
+            0.92,
+            1
+          ],
+          [
+            0.56,
+            1,
+            0.75
+          ],
+          [
+            1,
+            1.12,
+            0
+          ]
+        ],
+        "origin": "catch"
+      },
+      {
+        "id": "score10",
+        "file": "shared/fx/score10.svg",
+        "rect": [
+          -6.0,
+          -6.0,
+          12,
+          12
+        ],
+        "anchor": [
+          6.0,
+          6.0
+        ],
+        "durationMs": 480,
+        "layer": 10,
+        "trigger": "hit:10",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.6,
+            0
+          ],
+          [
+            0.15,
+            1,
+            1
+          ],
+          [
+            0.8,
+            0.85,
+            0.85
+          ],
+          [
+            1,
+            0.45,
+            0
+          ]
+        ],
+        "origin": "catch",
+        "to": "score",
+        "count": 3,
+        "staggerMs": 32,
+        "arc": 26
+      },
+      {
+        "id": "emotion10",
+        "rect": [
+          -18.0,
+          -18.0,
+          36,
+          36
+        ],
+        "anchor": [
+          18.0,
+          18.0
+        ],
+        "durationMs": 480,
+        "layer": 11,
+        "trigger": "hit:10",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.88,
+            0
+          ],
+          [
+            0.16,
+            1,
+            1
+          ],
+          [
+            0.76,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "origin": "hudHero",
+        "draw": "Портрет end.file выбранного героя в свободном круге HUD. При отсутствии места пропустить.",
+        "colors": [
+          "#FFD544"
+        ]
+      },
+      {
+        "id": "hit25",
+        "file": "shared/fx/hit25.svg",
+        "rect": [
+          -56.0,
+          -36.0,
+          112,
+          72
+        ],
+        "anchor": [
+          56.0,
+          36.0
+        ],
+        "durationMs": 720,
+        "layer": 8,
+        "trigger": "hit:25",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.62,
+            0
+          ],
+          [
+            0.17,
+            0.92,
+            1
+          ],
+          [
+            0.56,
+            1,
+            0.75
+          ],
+          [
+            1,
+            1.12,
+            0
+          ]
+        ],
+        "origin": "catch"
+      },
+      {
+        "id": "score25",
+        "file": "shared/fx/score25.svg",
+        "rect": [
+          -6.0,
+          -6.0,
+          12,
+          12
+        ],
+        "anchor": [
+          6.0,
+          6.0
+        ],
+        "durationMs": 720,
+        "layer": 10,
+        "trigger": "hit:25",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.6,
+            0
+          ],
+          [
+            0.15,
+            1,
+            1
+          ],
+          [
+            0.8,
+            0.85,
+            0.85
+          ],
+          [
+            1,
+            0.45,
+            0
+          ]
+        ],
+        "origin": "catch",
+        "to": "score",
+        "count": 4,
+        "staggerMs": 32,
+        "arc": 26
+      },
+      {
+        "id": "emotion25",
+        "rect": [
+          -18.0,
+          -18.0,
+          36,
+          36
+        ],
+        "anchor": [
+          18.0,
+          18.0
+        ],
+        "durationMs": 720,
+        "layer": 11,
+        "trigger": "hit:25",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.88,
+            0
+          ],
+          [
+            0.16,
+            1,
+            1
+          ],
+          [
+            0.76,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "origin": "hudHero",
+        "draw": "Портрет end.file выбранного героя в свободном круге HUD. При отсутствии места пропустить.",
+        "colors": [
+          "#FF9BAD"
+        ]
+      },
+      {
+        "id": "trail5",
+        "file": "shared/fx/trail5.svg",
+        "rect": [
+          -4.5,
+          -4.5,
+          9,
+          9
+        ],
+        "anchor": [
+          4.5,
+          4.5
+        ],
+        "durationMs": 150,
+        "layer": 5,
+        "trigger": "flight:5",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            1,
+            0.75
+          ],
+          [
+            1,
+            0.3,
+            0
+          ]
+        ],
+        "origin": "itemCenter",
+        "historyMs": [
+          45,
+          95,
+          145
+        ]
+      },
+      {
+        "id": "reset25",
+        "file": "shared/icons/reset.svg",
+        "rect": [
+          -12.0,
+          -12.0,
+          24,
+          24
+        ],
+        "anchor": [
+          12.0,
+          12.0
+        ],
+        "durationMs": 720,
+        "layer": 11,
+        "trigger": "hit:25",
+        "reduced": "omit",
+        "frames": [
+          [
+            0,
+            0.8,
+            0.2
+          ],
+          [
+            0.14,
+            1,
+            1
+          ],
+          [
+            0.78,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "origin": "tempo",
+        "excludeModes": [
+          "duel",
+          "training"
+        ]
+      }
+    ],
+    "frameColumns": [
+      "t",
+      "scale",
+      "opacity"
+    ],
+    "ordinary": "RC2 hit",
+    "reduced": "Только номинал и фактический темп. Без эффектов и следов.",
+    "reset": {
+      "3": 1,
+      "5": 2,
+      "10": 4,
+      "25": "start"
+    },
+    "geometry": {
+      "width": 390,
+      "height": 480,
+      "feet": [
+        195,
+        428
+      ],
+      "item": [
+        44,
+        26
+      ],
+      "rim": 72,
+      "paths": {
+        "LT": [
+          [
+            27,
+            112
+          ],
+          [
+            110,
+            154
+          ],
+          [
+            110,
+            172
+          ]
+        ],
+        "RT": [
+          [
+            363,
+            112
+          ],
+          [
+            280,
+            154
+          ],
+          [
+            280,
+            172
+          ]
+        ],
+        "LB": [
+          [
+            27,
+            262
+          ],
+          [
+            110,
+            304
+          ],
+          [
+            110,
+            322
+          ]
+        ],
+        "RB": [
+          [
+            363,
+            262
+          ],
+          [
+            280,
+            304
+          ],
+          [
+            280,
+            322
+          ]
+        ]
+      },
+      "drop": 0.15
+    }
+  }
+}

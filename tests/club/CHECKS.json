@@ -1,0 +1,575 @@
+{
+  "purpose": "Входы и ожидаемые результаты. Пример дуэли фиксирован для тестов, в игре каждый вызов получает новый план.",
+  "solo": [
+    {
+      "before": {
+        "progress": 9,
+        "level": 1
+      },
+      "caughtValueOrZeroForMiss": 1,
+      "after": {
+        "progress": 10,
+        "level": 2,
+        "pointsDelta": 1,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 70,
+        "level": 8
+      },
+      "caughtValueOrZeroForMiss": 3,
+      "after": {
+        "progress": 71,
+        "level": 7,
+        "pointsDelta": 3,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 70,
+        "level": 8
+      },
+      "caughtValueOrZeroForMiss": 5,
+      "after": {
+        "progress": 71,
+        "level": 6,
+        "pointsDelta": 5,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 70,
+        "level": 8
+      },
+      "caughtValueOrZeroForMiss": 10,
+      "after": {
+        "progress": 71,
+        "level": 4,
+        "pointsDelta": 10,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 70,
+        "level": 8
+      },
+      "caughtValueOrZeroForMiss": 25,
+      "after": {
+        "progress": 0,
+        "level": 1,
+        "pointsDelta": 25,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 28,
+        "level": 3
+      },
+      "caughtValueOrZeroForMiss": 10,
+      "after": {
+        "progress": 29,
+        "level": 1,
+        "pointsDelta": 10,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 9,
+        "level": 1
+      },
+      "caughtValueOrZeroForMiss": 3,
+      "after": {
+        "progress": 10,
+        "level": 1,
+        "pointsDelta": 3,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 10,
+        "level": 1
+      },
+      "caughtValueOrZeroForMiss": 1,
+      "after": {
+        "progress": 11,
+        "level": 2,
+        "pointsDelta": 1,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 70,
+        "level": 8
+      },
+      "caughtValueOrZeroForMiss": 0,
+      "after": {
+        "progress": 70,
+        "level": 8,
+        "pointsDelta": 0,
+        "missDelta": 1
+      }
+    },
+    {
+      "before": {
+        "progress": 72,
+        "level": 3
+      },
+      "caughtValueOrZeroForMiss": 1,
+      "after": {
+        "progress": 73,
+        "level": 4,
+        "pointsDelta": 1,
+        "missDelta": 0
+      }
+    },
+    {
+      "before": {
+        "progress": 6,
+        "level": 1
+      },
+      "caughtValueOrZeroForMiss": 25,
+      "after": {
+        "progress": 0,
+        "level": 1,
+        "pointsDelta": 25,
+        "missDelta": 0
+      }
+    }
+  ],
+  "pauseSwitch": {
+    "hero": "A",
+    "from": "F",
+    "to": "S",
+    "tierPoints": 25,
+    "before": "Радужный карп кои",
+    "after": "Спиральная галактика",
+    "lane": "RT",
+    "progressFraction": 0.55,
+    "assert": "All game state stays frozen. On catch credit S.25 only, reset level, add 25 once."
+  },
+  "duel": {
+    "plan": [
+      {
+        "id": 1,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 400,
+        "hitMs": 3600
+      },
+      {
+        "id": 2,
+        "lane": "RT",
+        "points": 5,
+        "levelAtSpawn": 1,
+        "spawnMs": 2250,
+        "hitMs": 5213
+      },
+      {
+        "id": 3,
+        "lane": "RB",
+        "points": 3,
+        "levelAtSpawn": 1,
+        "spawnMs": 4100,
+        "hitMs": 7177
+      },
+      {
+        "id": 4,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 5950,
+        "hitMs": 9150
+      },
+      {
+        "id": 5,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 7800,
+        "hitMs": 11000
+      },
+      {
+        "id": 6,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 11000,
+        "hitMs": 14200
+      },
+      {
+        "id": 7,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 12850,
+        "hitMs": 16050
+      },
+      {
+        "id": 8,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 14700,
+        "hitMs": 17900
+      },
+      {
+        "id": 9,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 16550,
+        "hitMs": 19750
+      },
+      {
+        "id": 10,
+        "lane": "RB",
+        "points": 3,
+        "levelAtSpawn": 1,
+        "spawnMs": 18400,
+        "hitMs": 21477
+      },
+      {
+        "id": 11,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 20250,
+        "hitMs": 23450
+      },
+      {
+        "id": 12,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 22100,
+        "hitMs": 25300
+      },
+      {
+        "id": 13,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 23950,
+        "hitMs": 26920
+      },
+      {
+        "id": 14,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 25640,
+        "hitMs": 28610
+      },
+      {
+        "id": 15,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 28610,
+        "hitMs": 31580
+      },
+      {
+        "id": 16,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 30300,
+        "hitMs": 33270
+      },
+      {
+        "id": 17,
+        "lane": "LB",
+        "points": 3,
+        "levelAtSpawn": 2,
+        "spawnMs": 31990,
+        "hitMs": 34846
+      },
+      {
+        "id": 18,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 33680,
+        "hitMs": 36650
+      },
+      {
+        "id": 19,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 35370,
+        "hitMs": 38570
+      },
+      {
+        "id": 20,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 37220,
+        "hitMs": 40190
+      },
+      {
+        "id": 21,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 40190,
+        "hitMs": 42930
+      },
+      {
+        "id": 22,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 41720,
+        "hitMs": 44460
+      },
+      {
+        "id": 23,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 43250,
+        "hitMs": 45990
+      },
+      {
+        "id": 24,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 44780,
+        "hitMs": 47520
+      },
+      {
+        "id": 25,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 47520,
+        "hitMs": 50260
+      },
+      {
+        "id": 26,
+        "lane": "LT",
+        "points": 3,
+        "levelAtSpawn": 3,
+        "spawnMs": 49050,
+        "hitMs": 51685
+      },
+      {
+        "id": 27,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 50580,
+        "hitMs": 53320
+      },
+      {
+        "id": 28,
+        "lane": "RB",
+        "points": 3,
+        "levelAtSpawn": 2,
+        "spawnMs": 52110,
+        "hitMs": 54966
+      },
+      {
+        "id": 29,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 53800,
+        "hitMs": 56540
+      },
+      {
+        "id": 30,
+        "lane": "LT",
+        "points": 10,
+        "levelAtSpawn": 2,
+        "spawnMs": 55330,
+        "hitMs": 57982
+      },
+      {
+        "id": 31,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 57020,
+        "hitMs": 59760
+      },
+      {
+        "id": 32,
+        "lane": "RB",
+        "points": 5,
+        "levelAtSpawn": 1,
+        "spawnMs": 58550,
+        "hitMs": 61513
+      },
+      {
+        "id": 33,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 60400,
+        "hitMs": 63370
+      },
+      {
+        "id": 34,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 62090,
+        "hitMs": 65290
+      },
+      {
+        "id": 35,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 63940,
+        "hitMs": 66910
+      },
+      {
+        "id": 36,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 65630,
+        "hitMs": 68370
+      },
+      {
+        "id": 37,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 4,
+        "spawnMs": 67160,
+        "hitMs": 69670
+      },
+      {
+        "id": 38,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 4,
+        "spawnMs": 69670,
+        "hitMs": 72180
+      },
+      {
+        "id": 39,
+        "lane": "LB",
+        "points": 3,
+        "levelAtSpawn": 4,
+        "spawnMs": 71040,
+        "hitMs": 73453
+      },
+      {
+        "id": 40,
+        "lane": "RB",
+        "points": 3,
+        "levelAtSpawn": 4,
+        "spawnMs": 72410,
+        "hitMs": 74823
+      },
+      {
+        "id": 41,
+        "lane": "LT",
+        "points": 1,
+        "levelAtSpawn": 3,
+        "spawnMs": 73780,
+        "hitMs": 76520
+      },
+      {
+        "id": 42,
+        "lane": "LB",
+        "points": 3,
+        "levelAtSpawn": 2,
+        "spawnMs": 75310,
+        "hitMs": 78166
+      },
+      {
+        "id": 43,
+        "lane": "LB",
+        "points": 25,
+        "levelAtSpawn": 2,
+        "spawnMs": 78166,
+        "hitMs": 80726
+      },
+      {
+        "id": 44,
+        "lane": "RT",
+        "points": 1,
+        "levelAtSpawn": 2,
+        "spawnMs": 79856,
+        "hitMs": 82826
+      },
+      {
+        "id": 45,
+        "lane": "RT",
+        "points": 5,
+        "levelAtSpawn": 1,
+        "spawnMs": 82826,
+        "hitMs": 85789
+      },
+      {
+        "id": 46,
+        "lane": "RT",
+        "points": 3,
+        "levelAtSpawn": 1,
+        "spawnMs": 85789,
+        "hitMs": 88866
+      },
+      {
+        "id": 47,
+        "lane": "LT",
+        "points": 3,
+        "levelAtSpawn": 1,
+        "spawnMs": 87639,
+        "hitMs": 90716
+      },
+      {
+        "id": 48,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 89489,
+        "hitMs": 92689
+      },
+      {
+        "id": 49,
+        "lane": "RB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 92689,
+        "hitMs": 95889
+      },
+      {
+        "id": 50,
+        "lane": "LB",
+        "points": 1,
+        "levelAtSpawn": 1,
+        "spawnMs": 94539,
+        "hitMs": 97739
+      }
+    ],
+    "allCaught": {
+      "count": 50,
+      "score": 115,
+      "maxStreak": 50
+    },
+    "noneCaught": {
+      "count": 0,
+      "score": 0,
+      "misses": 50,
+      "resolved": 50
+    },
+    "tie": "Equal score = draw"
+  }
+}

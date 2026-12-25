@@ -1,0 +1,531 @@
+{
+  "revision": "C0-v1.0",
+  "kind": "synthetic_test_data_only",
+  "game_execution": "NOT_RUN",
+  "units": "Условные единицы игрового времени. Числа задают тестовые данные, не скорость игры.",
+  "semantics": "Каждый пример независим. В начале граничных примеров 0 очков и 0 промахов. Сначала ввод в порядке order, затем прибытия. Повторный ID и события после конца не добавляют исходов. Очередь для контроля генератора проверяется отдельно.",
+  "mapping": {
+    "LT": [
+      "UL",
+      "KeyQ",
+      "Й"
+    ],
+    "RT": [
+      "UR",
+      "KeyW",
+      "Ц"
+    ],
+    "LB": [
+      "LL",
+      "KeyA",
+      "Ф"
+    ],
+    "RB": [
+      "LR",
+      "KeyS",
+      "Ы"
+    ]
+  },
+  "tests": [
+    "T03",
+    "T04",
+    "T05",
+    "T09",
+    "T20"
+  ],
+  "boundary": [
+    {
+      "id": "before",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [
+        {
+          "t": 99,
+          "order": 1,
+          "position": "RT"
+        }
+      ],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "hit"
+        ],
+        "score": 1,
+        "misses": 0,
+        "state": "running"
+      }
+    },
+    {
+      "id": "equal",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [
+        {
+          "t": 100,
+          "order": 1,
+          "position": "RT"
+        }
+      ],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "hit"
+        ],
+        "score": 1,
+        "misses": 0,
+        "state": "running"
+      }
+    },
+    {
+      "id": "after",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [
+        {
+          "t": 101,
+          "order": 1,
+          "position": "RT"
+        }
+      ],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "miss"
+        ],
+        "score": 0,
+        "misses": 1,
+        "state": "running"
+      }
+    },
+    {
+      "id": "two_commands",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [
+        {
+          "t": 100,
+          "order": 1,
+          "position": "RT"
+        },
+        {
+          "t": 100,
+          "order": 2,
+          "position": "LT"
+        }
+      ],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "miss"
+        ],
+        "score": 0,
+        "misses": 1,
+        "state": "running"
+      }
+    },
+    {
+      "id": "duplicate_id",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [
+        {
+          "t": 100,
+          "order": 1,
+          "position": "RT"
+        }
+      ],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        },
+        {
+          "t": 100,
+          "item_id": "p1",
+          "lane": "RT"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "hit"
+        ],
+        "score": 1,
+        "misses": 0,
+        "state": "running"
+      }
+    },
+    {
+      "id": "terminal",
+      "mode": "classic",
+      "initial_position": "LB",
+      "inputs": [],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "1",
+          "lane": "LT"
+        },
+        {
+          "t": 200,
+          "item_id": "2",
+          "lane": "RT"
+        },
+        {
+          "t": 300,
+          "item_id": "3",
+          "lane": "RB"
+        },
+        {
+          "t": 400,
+          "item_id": "4",
+          "lane": "LB"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "miss",
+          "miss",
+          "miss"
+        ],
+        "score": 0,
+        "misses": 3,
+        "state": "result"
+      }
+    },
+    {
+      "id": "training",
+      "mode": "training",
+      "initial_position": "LB",
+      "inputs": [],
+      "arrivals": [
+        {
+          "t": 100,
+          "item_id": "1",
+          "lane": "LT"
+        },
+        {
+          "t": 200,
+          "item_id": "2",
+          "lane": "RT"
+        },
+        {
+          "t": 300,
+          "item_id": "3",
+          "lane": "RB"
+        },
+        {
+          "t": 400,
+          "item_id": "4",
+          "lane": "LB"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "miss",
+          "miss",
+          "miss",
+          "hit"
+        ],
+        "score": 1,
+        "misses": 3,
+        "state": "running"
+      }
+    }
+  ],
+  "schedule": {
+    "thresholds": {
+      "notice": 60,
+      "switch": 40,
+      "same_lane": 30,
+      "max_visible": 2
+    },
+    "semantics": "Пары [дорожка, появление, прибытие]. Для теста время появления равно началу видимости. Интервалы видимости полуоткрытые. Проверяем кандидата, добавленного в конец по времени прибытия. Проверка геометрического перекрытия выполняется отдельно.",
+    "cases": [
+      {
+        "id": "short_notice",
+        "accepted_plan": [],
+        "candidate": [
+          "LT",
+          30,
+          89
+        ],
+        "expected_valid": false
+      },
+      {
+        "id": "notice_equal",
+        "accepted_plan": [],
+        "candidate": [
+          "LT",
+          30,
+          90
+        ],
+        "expected_valid": true
+      },
+      {
+        "id": "switch_short",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ]
+        ],
+        "candidate": [
+          "RB",
+          60,
+          139
+        ],
+        "expected_valid": false
+      },
+      {
+        "id": "switch_equal",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ]
+        ],
+        "candidate": [
+          "RB",
+          60,
+          140
+        ],
+        "expected_valid": true
+      },
+      {
+        "id": "same_short",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ]
+        ],
+        "candidate": [
+          "LT",
+          60,
+          129
+        ],
+        "expected_valid": false
+      },
+      {
+        "id": "same_equal",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ]
+        ],
+        "candidate": [
+          "LT",
+          60,
+          130
+        ],
+        "expected_valid": true
+      },
+      {
+        "id": "same_moment",
+        "accepted_plan": [
+          [
+            "RT",
+            0,
+            100
+          ]
+        ],
+        "candidate": [
+          "LB",
+          10,
+          100
+        ],
+        "expected_valid": false
+      },
+      {
+        "id": "crowded",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ],
+          [
+            "RT",
+            40,
+            140
+          ]
+        ],
+        "candidate": [
+          "LB",
+          80,
+          180
+        ],
+        "expected_valid": false
+      },
+      {
+        "id": "slot_free",
+        "accepted_plan": [
+          [
+            "LT",
+            0,
+            100
+          ],
+          [
+            "RT",
+            40,
+            140
+          ]
+        ],
+        "candidate": [
+          "LB",
+          100,
+          180
+        ],
+        "expected_valid": true
+      },
+      {
+        "id": "out_of_order",
+        "accepted_plan": [
+          [
+            "RT",
+            0,
+            160
+          ]
+        ],
+        "candidate": [
+          "LT",
+          20,
+          100
+        ],
+        "expected_valid": false
+      }
+    ]
+  },
+  "world_switch": {
+    "condition": "Страница 10 обзора R1. Снимок на паузе. Для этого примера равномерный путь длится 1000 единиц, последние 15% занимает сход. Подготовка не продвигает часы. Новые события до 1750 не создаются.",
+    "initial_world": "G",
+    "paths": [
+      [
+        "G"
+      ],
+      [
+        "G",
+        "M"
+      ],
+      [
+        "G",
+        "M",
+        "G"
+      ]
+    ],
+    "core": {
+      "session": "demo-1",
+      "hero": "A",
+      "mode": "classic",
+      "balance": "fixture",
+      "score": 128,
+      "misses": 1,
+      "position": "RB",
+      "time": 1000,
+      "level": 4,
+      "progress": 8,
+      "generator_token": "opaque-17",
+      "next_spawn": 1800,
+      "queue": [
+        {
+          "id": "p4",
+          "lane": "LT",
+          "spawn": 1800,
+          "hit": 2800
+        }
+      ],
+      "active": [
+        {
+          "id": "p1",
+          "lane": "RB",
+          "spawn": 100,
+          "hit": 1100,
+          "u": 0.9,
+          "phase": "drop"
+        },
+        {
+          "id": "p2",
+          "lane": "LB",
+          "spawn": 450,
+          "hit": 1450,
+          "u": 0.55,
+          "phase": "lane"
+        },
+        {
+          "id": "p3",
+          "lane": "RT",
+          "spawn": 750,
+          "hit": 1750,
+          "u": 0.25,
+          "phase": "lane"
+        }
+      ]
+    },
+    "expected_while_paused": {
+      "core_unchanged": true,
+      "hearts": 2,
+      "auto_resume": false
+    },
+    "after_explicit_resume": {
+      "inputs": [
+        {
+          "t": 1450,
+          "position": "LB"
+        }
+      ],
+      "expected": [
+        {
+          "t": 1100,
+          "id": "p1",
+          "result": "hit",
+          "score": 129,
+          "hearts": 2
+        },
+        {
+          "t": 1450,
+          "id": "p2",
+          "result": "hit",
+          "score": 130,
+          "hearts": 2
+        },
+        {
+          "t": 1750,
+          "id": "p3",
+          "result": "miss",
+          "score": 130,
+          "hearts": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101c30">
+  <meta name="application-name" content="Catch v1.1 · Трофеи">
+  <title>Лови! — Catch</title>
+  <link rel="icon" href="./assets/ui/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <style>body{margin:0;background:#101c30;color:#fff8ea;font-family:Arial,sans-serif}[hidden]{display:none!important}</style>
+  <link rel="stylesheet" href="./src/club.css">
+</head>
+<body>
+  <main id="app">
+    <canvas id="backdrop" aria-hidden="true"></canvas>
+    <div id="warning" role="status" aria-atomic="true" hidden></div>
+    <section id="menu" aria-label="Главное меню" hidden>
+      <div class="menu-main">
+        <h1><img id="brand" alt="Лови!" src="./assets/ui/logo.svg"></h1>
+        <div id="heroPreview"><canvas id="preview" aria-hidden="true" width="600" height="1000"></canvas></div>
+        <div class="choices">
+          <button id="worldMenu" class="slab world-opener" aria-haspopup="dialog">
+            <img class="collectible" alt=""><span></span><img class="symbol" alt="" src="./assets/ui/swap.svg">
+          </button>
+          <div class="heroes" role="group" aria-label="Выбери героя">
+            <button data-hero="V" aria-label="Владимир">
+              <span class="portrait"><img alt=""></span><span class="tick"></span>
+              <strong>Владимир</strong><span class="best"><img alt="" src="./assets/ui/trophy.svg"><span class="record"></span></span>
+            </button>
+            <button data-hero="A" aria-label="Александр">
+              <span class="portrait"><img alt=""></span><span class="tick"></span>
+              <strong>Александр</strong><span class="best"><img alt="" src="./assets/ui/trophy.svg"><span class="record"></span></span>
+            </button>
+          </div>
+          <div class="modes" role="group" aria-label="Режим игры" aria-describedby="modeHint">
+            <button data-mode="training">Обучение</button>
+            <button data-mode="classic">Классика</button>
+            <button data-mode="hardcore">Хардкор</button>
+          </div>
+          <div class="ruleline"><p id="modeHint" aria-live="polite"></p><button id="rare" class="slab" aria-pressed="false">Трофеи</button></div>
+          <button id="play" class="primary"><img class="symbol" alt="" src="./assets/ui/play.svg">Играть</button>
+          <nav id="extras"><button class="slab" data-view="album">Альбом</button><button class="slab" data-view="awards">Награды</button><button class="slab" data-view="duelSetup">Вдвоём</button></nav>
+        </div>
+      </div>
+      <div class="tools">
+        <button id="helpMenu" class="square slab" aria-label="Как играть" aria-haspopup="dialog"><span data-icon="help" aria-hidden="true"></span></button>
+        <button id="settingsMenu" class="square slab" aria-label="Настройки" aria-haspopup="dialog"><span data-icon="settings" aria-hidden="true"></span></button>
+      </div>
+    </section>
+    <section id="game" aria-label="Партия" hidden>
+      <div id="matchHead">
+      <header class="hud">
+        <div class="stats slab">
+          <div class="points"><span>Счёт</span><strong id="score">0</strong></div>
+          <div id="level"></div>
+          <div id="life" role="img"></div>
+        </div>
+        <button id="mute" class="slab square" aria-pressed="false" aria-label="Приглушить звук"><span data-icon="sound" aria-hidden="true"></span></button>
+        <button id="pause" class="slab square" aria-label="Пауза"><span data-icon="pause" aria-hidden="true"></span></button>
+      </header>
+      </div>
+      <div class="arena">
+        <div id="field">
+          <canvas id="scene" role="img" aria-label="Игровая сцена"></canvas>
+          <div id="countdown" hidden></div>
+          <output id="feedback" aria-live="polite" hidden></output>
+          <button id="hint" aria-label="Пропустить подсказку" hidden><span></span><img class="symbol" alt="" src="./assets/ui/close.svg"></button>
+        </div>
+        <div id="controls" aria-label="Позиции ловли" role="group">
+          <button class="slab" data-lane="LT" aria-label="Слева сверху" aria-keyshortcuts="q">
+            <span data-icon="arrow_lt" aria-hidden="true"></span><kbd>Q <span>/</span> Й</kbd><i></i>
+          </button>
+          <button class="slab" data-lane="RT" aria-label="Справа сверху" aria-keyshortcuts="w">
+            <span data-icon="arrow_rt" aria-hidden="true"></span><kbd>W <span>/</span> Ц</kbd><i></i>
+          </button>
+          <button class="slab" data-lane="LB" aria-label="Слева снизу" aria-keyshortcuts="a">
+            <span data-icon="arrow_lb" aria-hidden="true"></span><kbd>A <span>/</span> Ф</kbd><i></i>
+          </button>
+          <button class="slab" data-lane="RB" aria-label="Справа снизу" aria-keyshortcuts="s">
+            <span data-icon="arrow_rb" aria-hidden="true"></span><kbd>S <span>/</span> Ы</kbd><i></i>
+          </button>
+        </div>
+      </div>
+    </section>
+    <dialog id="panel" aria-labelledby="panelTitle"><div id="panelContent"></div></dialog>
+    <section id="boot" role="status">
+      <img class="boot-logo" src="./assets/ui/logo.svg" alt="Лови!">
+      <p>Загружаем игру…</p>
+      <button onclick="location.reload()" hidden>Повторить</button>
+      <noscript>Для запуска игры включите JavaScript.</noscript>
+    </section>
+  </main>
+  <script type="module" src="./src/main.js" onerror="document.querySelector('#boot p').textContent='Не удалось загрузить игру. Проверьте подключение и повторите попытку.';document.querySelector('#boot button').hidden=false"></script>
+</body>
+</html>

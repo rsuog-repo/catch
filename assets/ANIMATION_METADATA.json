@@ -1,0 +1,7343 @@
+{
+  "coordinates": "scene except end (local portrait box), anchor local to rect, ms, z ascending",
+  "pose": {
+    "duration_ms": 0,
+    "cancelPrevious": true,
+    "initial": "LB"
+  },
+  "reducedMotion": "skip decorative events; end static; keep selected outline and HUD",
+  "worlds": {
+    "G": {
+      "V": {
+        "card": {
+          "file": "G/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "G/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "G/hero/V/LT.webp",
+              "rect": [
+                118.7,
+                160.078,
+                128.62,
+                273.372
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                76.3,
+                267.922
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "G/hero/V/RT.webp",
+              "rect": [
+                142.68,
+                160.078,
+                128.62,
+                273.372
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                52.32,
+                267.922
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "G/hero/V/LB.webp",
+              "rect": [
+                113.714,
+                189.38,
+                128.816,
+                243.276
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                81.286,
+                238.62
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "G/hero/V/RB.webp",
+              "rect": [
+                147.47,
+                189.38,
+                128.816,
+                243.276
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                47.53,
+                238.62
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "G/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "G/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "G/hero/A/LT.webp",
+              "rect": [
+                122.793,
+                164.519,
+                128.226,
+                267.102
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                72.207,
+                263.481
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "G/hero/A/RT.webp",
+              "rect": [
+                138.981,
+                164.519,
+                128.226,
+                267.102
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                56.019,
+                263.481
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "G/hero/A/LB.webp",
+              "rect": [
+                114.042,
+                173.178,
+                134.312,
+                258.324
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                80.958,
+                254.822
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "G/hero/A/RB.webp",
+              "rect": [
+                141.646,
+                173.178,
+                134.312,
+                258.324
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                53.354,
+                254.822
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "G/fx/hit.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "G/fx/miss.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "G/fx/select.svg",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "M": {
+      "V": {
+        "card": {
+          "file": "M/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "M/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "M/hero/V/LT.webp",
+              "rect": [
+                107.287,
+                134.269,
+                143.161,
+                299.706
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                87.713,
+                293.731
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "M/hero/V/RT.webp",
+              "rect": [
+                139.552,
+                134.269,
+                143.161,
+                299.706
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                55.448,
+                293.731
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "M/hero/V/LB.webp",
+              "rect": [
+                107.925,
+                151.025,
+                147.375,
+                282.15
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                87.075,
+                276.975
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "M/hero/V/RB.webp",
+              "rect": [
+                134.7,
+                151.025,
+                147.375,
+                282.15
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                60.3,
+                276.975
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "M/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "M/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "M/hero/A/LT.webp",
+              "rect": [
+                109.6,
+                130.32,
+                152.012,
+                305.976
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                85.4,
+                297.68
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "M/hero/A/RT.webp",
+              "rect": [
+                128.388,
+                130.32,
+                152.012,
+                305.976
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                66.612,
+                297.68
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "M/hero/A/LB.webp",
+              "rect": [
+                115.392,
+                165.636,
+                135.034,
+                268.356
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                79.608,
+                262.364
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "M/hero/A/RB.webp",
+              "rect": [
+                139.574,
+                165.636,
+                135.034,
+                268.356
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                55.426,
+                262.364
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "M/fx/hit.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 120,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1.008,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "M/fx/miss.svg",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 160,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                0.99,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "M/fx/select.svg",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "F": {
+      "V": {
+        "card": {
+          "file": "F/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "F/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "F/hero/V/LT.webp",
+              "rect": [
+                115.498,
+                159.6037,
+                138.659,
+                271.7666
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                79.502,
+                268.3963
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "F/hero/V/RT.webp",
+              "rect": [
+                135.843,
+                159.6037,
+                138.659,
+                271.7666
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                59.157,
+                268.3963
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "F/hero/V/LB.webp",
+              "rect": [
+                115.352,
+                196.4687,
+                134.672,
+                234.4387
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                79.648,
+                231.5313
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "F/hero/V/RB.webp",
+              "rect": [
+                139.976,
+                196.4687,
+                134.672,
+                234.4387
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                55.024,
+                231.5313
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "F/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "F/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "F/hero/A/LT.webp",
+              "rect": [
+                116.124,
+                159.6037,
+                138.659,
+                271.7666
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                78.876,
+                268.3963
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "F/hero/A/RT.webp",
+              "rect": [
+                135.217,
+                159.6037,
+                138.659,
+                271.7666
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                59.783,
+                268.3963
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "F/hero/A/LB.webp",
+              "rect": [
+                117.176,
+                164.1118,
+                134.672,
+                267.2019
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                77.824,
+                263.8882
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "F/hero/A/RB.webp",
+              "rect": [
+                138.152,
+                164.1118,
+                134.672,
+                267.2019
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                56.848,
+                263.8882
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "F/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "F/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "F/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "P": {
+      "V": {
+        "card": {
+          "file": "P/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "P/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "P/hero/V/LT.webp",
+              "rect": [
+                115.498,
+                164.0441,
+                138.659,
+                270.3567
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                79.502,
+                263.9559
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "P/hero/V/RT.webp",
+              "rect": [
+                135.843,
+                164.0441,
+                138.659,
+                270.3567
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                59.157,
+                263.9559
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "P/hero/V/LB.webp",
+              "rect": [
+                111.704,
+                200.6152,
+                134.672,
+                233.168
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                83.296,
+                227.3848
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "P/hero/V/RB.webp",
+              "rect": [
+                143.624,
+                200.6152,
+                134.672,
+                233.168
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                51.376,
+                227.3848
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "P/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "P/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "P/hero/A/LT.webp",
+              "rect": [
+                115.811,
+                164.0441,
+                138.659,
+                270.3567
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                79.189,
+                263.9559
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "P/hero/A/RT.webp",
+              "rect": [
+                135.53,
+                164.0441,
+                138.659,
+                270.3567
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                59.47,
+                263.9559
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "P/hero/A/LB.webp",
+              "rect": [
+                113.528,
+                168.7346,
+                134.672,
+                265.5525
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                81.472,
+                259.2654
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "P/hero/A/RB.webp",
+              "rect": [
+                141.8,
+                168.7346,
+                134.672,
+                265.5525
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                53.2,
+                259.2654
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "P/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 200,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "P/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 280,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "P/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 100,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "S": {
+      "V": {
+        "card": {
+          "file": "S/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "S/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "S/hero/V/LT.webp",
+              "rect": [
+                105.99,
+                137.107,
+                155.25,
+                302.19
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                89.01,
+                290.89300000000003
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "S/hero/V/RT.webp",
+              "rect": [
+                128.76,
+                137.107,
+                155.25,
+                302.19
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                66.24000000000001,
+                290.89300000000003
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "S/hero/V/LB.webp",
+              "rect": [
+                106.555,
+                187.712,
+                149.625,
+                251.45
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                88.445,
+                240.288
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "S/hero/V/RB.webp",
+              "rect": [
+                133.82,
+                187.712,
+                149.625,
+                251.45
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                61.18000000000001,
+                240.288
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "S/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "S/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "S/hero/A/LT.webp",
+              "rect": [
+                107.37,
+                136.266,
+                158.7,
+                303.064
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                87.63,
+                291.73400000000004
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "S/hero/A/RT.webp",
+              "rect": [
+                123.93,
+                136.266,
+                158.7,
+                303.064
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                71.07,
+                291.73400000000004
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "S/hero/A/LB.webp",
+              "rect": [
+                111.21,
+                164.544,
+                149.625,
+                273.687
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                83.79,
+                263.456
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "S/hero/A/RB.webp",
+              "rect": [
+                129.165,
+                164.544,
+                149.625,
+                273.687
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                65.83500000000001,
+                263.456
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "S/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "S/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "S/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    },
+    "R": {
+      "V": {
+        "card": {
+          "file": "R/cards/V.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "R/hero/V/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "R/hero/V/LT.webp",
+              "rect": [
+                104.61,
+                133.779,
+                155.25,
+                314.562
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                90.39,
+                294.221
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "R/hero/V/RT.webp",
+              "rect": [
+                130.14,
+                133.779,
+                155.25,
+                314.562
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                64.86000000000001,
+                294.221
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "R/hero/V/LB.webp",
+              "rect": [
+                105.89,
+                184.455,
+                148.96,
+                264.299
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                89.11,
+                243.545
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "R/hero/V/RB.webp",
+              "rect": [
+                135.15,
+                184.455,
+                148.96,
+                264.299
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                59.849999999999994,
+                243.545
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      },
+      "A": {
+        "card": {
+          "file": "R/cards/A.webp",
+          "rect": [
+            0,
+            0,
+            92,
+            76
+          ]
+        },
+        "end": {
+          "event": "end",
+          "file": "R/hero/A/end.webp",
+          "rect": [
+            0,
+            0,
+            96,
+            96
+          ],
+          "duration_ms": 140,
+          "anchor": [
+            48,
+            96
+          ],
+          "z": 9,
+          "reducedMotion": "instant",
+          "opacity": [
+            0,
+            1
+          ]
+        },
+        "poses": {
+          "LT": {
+            "body": {
+              "file": "R/hero/A/LT.webp",
+              "rect": [
+                109.44,
+                133.918,
+                160.77,
+                313.639
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                85.56,
+                294.082
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                55,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                68,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RT": {
+            "body": {
+              "file": "R/hero/A/RT.webp",
+              "rect": [
+                119.79,
+                133.918,
+                160.77,
+                313.639
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                75.21,
+                294.082
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                225,
+                134.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                238,
+                166,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "LB": {
+            "body": {
+              "file": "R/hero/A/LB.webp",
+              "rect": [
+                113.87,
+                155.468,
+                143.64,
+                292.82
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                81.13,
+                272.53200000000004
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                55,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                68,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          },
+          "RB": {
+            "body": {
+              "file": "R/hero/A/RB.webp",
+              "rect": [
+                132.49,
+                155.468,
+                143.64,
+                292.82
+              ],
+              "event": "pose",
+              "duration_ms": 0,
+              "anchor": [
+                62.50999999999999,
+                272.53200000000004
+              ],
+              "z": 4
+            },
+            "hit": {
+              "file": "R/fx/hit.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 210,
+              "event": "hit",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "miss": {
+              "file": "R/fx/miss.webp",
+              "rect": [
+                225,
+                284.5,
+                110,
+                75
+              ],
+              "anchor": [
+                55,
+                37.5
+              ],
+              "duration_ms": 185,
+              "event": "miss",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            },
+            "select": {
+              "file": "R/fx/select.webp",
+              "rect": [
+                238,
+                316,
+                84,
+                32
+              ],
+              "anchor": [
+                42,
+                6
+              ],
+              "duration_ms": 90,
+              "event": "select",
+              "z": 8,
+              "reducedMotion": "omit",
+              "effectsOff": "omit",
+              "opacity": [
+                [
+                  0,
+                  0.8
+                ],
+                [
+                  0.25,
+                  1
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "bodyScaleY": [
+                1,
+                1,
+                1
+              ],
+              "timeFraction": [
+                0,
+                0.35,
+                1
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
